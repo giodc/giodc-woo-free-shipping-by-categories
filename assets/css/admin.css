@@ -1,0 +1,55 @@
+.giodc-wfsbc-wrap {
+    max-width: 1200px;
+}
+
+.giodc-wfsbc-section {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #c3c4c7;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.giodc-wfsbc-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #c3c4c7;
+}
+
+.giodc-wfsbc-wrap .form-table th {
+    width: 200px;
+}
+
+.giodc-wfsbc-wrap .form-table td select[multiple] {
+    min-height: 150px;
+}
+
+#category_ids option {
+    padding: 4px 8px;
+}
+
+.giodc-wfsbc-wrap .wp-list-table th,
+.giodc-wfsbc-wrap .wp-list-table td {
+    vertical-align: middle;
+}
+
+.giodc-wfsbc-wrap .button {
+    margin-right: 5px;
+}
+
+.giodc-wfsbc-notice {
+    padding: 10px 15px;
+    margin: 10px 0;
+    border-left: 4px solid #2271b1;
+    background: #f0f6fc;
+}
+
+.giodc-wfsbc-notice.success {
+    border-left-color: #00a32a;
+    background: #edfaef;
+}
+
+.giodc-wfsbc-notice.error {
+    border-left-color: #d63638;
+    background: #fcf0f1;
+}
